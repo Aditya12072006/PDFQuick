@@ -1,0 +1,6 @@
+{
+  "name": "PDFQuick",
+  "description": "Free Online PDF Tools — Fast, Easy, Secure. Merge, split, compress, convert, protect, and edit PDF files in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
